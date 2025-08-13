@@ -1,0 +1,8 @@
+{
+    "export_libraries": [":headers"],
+    "library_name": "libxr_loader",
+    "android": {
+        "export_libraries": null,
+        "library_name": null
+    }
+}
